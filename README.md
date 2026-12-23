@@ -2,8 +2,7 @@
 
 This project answers a simple question: **how well are five car dealers selling, and how much profit are they making?**
 
-![Dashboard preview](<img width="2080" height="1170" alt="dashboard" src="https://github.com/user-attachments/assets/fddef451-9a7a-4ca2-b259-9570ece0ac34" />
-)
+![Dashboard preview](Automotive Data Analyst/dashboard.png)
 
 *Preview drawn in Python from the sample data. It is not a Power BI screenshot.*
 
